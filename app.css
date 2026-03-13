@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+body{
+  font-family: 'Montserrat', sans-serif;
+}
+
+.navbar{
+    width: 100%;
+    padding:9px 0;
+    /* background-color:#F6F5F0; */
+    display:flex;
+    position:fixed;
+
+    top:0;
+    border:1px solid #ABA79F;
+
+}
+.logo{
+    width:20%;
+    display:flex;
+    justify-content: center;
+}
+.search{
+    width:60%;
+    
+    /* background-color: red;    */
+}
+.login{
+    width:20%;
+    display:flex;
+    justify-content: center;
+    gap:1rem;
+    align-items:center;
+}
+.card{
+    width:25%;
+    /* padding:20px; */
+    padding:0.5rem;
+    /* background-color: red; */
+    object-fit: cover;
+    border-radius:10px;
+    margin:1rem 1rem 1rem 1rem;
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+
+    
+    
+}
+
+.image{
+    width:100%;
+    height:200px;
+
+}
+
+.image img{
+    width:100%;
+    height:100%;
+    border-radius:10px;
+    object-fit: cover;
+}
+
+.card-footer{
+    width:100%;
+
+    display:flex;
+    /* background-color:lightgreen; */
+}
+.address{
+    display:flex;
+    /* background-color:pink; */
+    flex-direction:column;
+    width:65%;
+    color:#DFDFE3;
+    font-size:0.8rem;
+    justify-content: space-between;
+    gap:2px;
+}
+.cost{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    /* background-color:blue; */
+    width: 35%;
+    color:#DFDFE3;
+    justify-content: space-between;
+    font-size:0.8rem;
+    gap:2px;    
+
+}
+.card-footer h3{
+    color:black;
+}
+.main{
+    /* background-color:red; */
+    width:100%;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    margin-top:50px;
+    
+}
+.cost i{
+    font-size:0.5rem;
+}
+.cost button{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#28d73d;
+    border-radius:5px;
+    border:none;
+    padding:2px 3px;
+    color:white;
+    
+}
+.card:hover{
+    box-shadow: 0 0 10px #DFDFE3;
+}
+.login{
+    color:#ABA79F;
+}
+
+.search{
+    /* background-color:red; */
+    display:flex;
+    justify-content: center;
+    
+
+}
+#search{
+    height:100%;
+    width:90%;
+    padding:0 10px;
+    border-radius:5px;
+    border: 0.2px solid black;
+
+
+
+}
+
+#search:focus{
+    outline:none;
+}
